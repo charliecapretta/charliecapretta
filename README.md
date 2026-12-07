@@ -28,3 +28,8 @@ Students-only ride-share MVP with automatic driver matching and driver payment-p
 
 Hacklanta 2026
 Fintech prototype where AI trading agents propose prediction-market trades that must pass a governor: edge checks, per-trade and daily limits, and human approval before execution. Python JavaScript AI Agents
+
+[NBA Prediction Project](https://github.com/charliecapretta/NBA-Prediction-Project)
+
+Class project for Data Mining and Analysis
+Classified NBA players into modern position archetypes in order to better predict all NBA teams. Use k-means, PCA, linear regression, Decision tree, and  random forest.
